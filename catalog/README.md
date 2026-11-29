@@ -25,6 +25,7 @@ catalog/
   locations/
   maps/
   medals/
+  merchants/
   plants/
   pouches/
   quests/
@@ -218,7 +219,7 @@ completionMedalTemplateId
 Установите зафиксированную для этого каталога версию пакета:
 
 ```bash
-python -m pip install "git+https://github.com/anastas-makar/owl-catalog-tools.git@v0.2.0"
+python -m pip install "git+https://github.com/anastas-makar/owl-catalog-tools.git@v0.3.0"
 ```
 
 Устанавливать пакет заново перед каждой проверкой не нужно.
@@ -257,6 +258,7 @@ MIME-тип. Для мебели дополнительно сравнивают
 * [Локации](locations/README.md)
 * [Карты](maps/README.md)
 * [Медали](medals/README.md)
+* [Торговцы](merchants/README.md)
 * [Растения](plants/README.md)
 * [Квесты](quests/README.md)
 * [Рецепты](recipes/README.md)

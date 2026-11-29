@@ -17,7 +17,7 @@
 5. Установите инструмент проверки (это требуется только при первой настройке или обновлении его версии):
 
    ```bash
-   python -m pip install "git+https://github.com/anastas-makar/owl-catalog-tools.git@v0.2.0"
+   python -m pip install "git+https://github.com/anastas-makar/owl-catalog-tools.git@v0.3.0"
    ```
 
    Для проверки требуется Python 3.11 или новее и Git.
@@ -60,6 +60,7 @@
 * [локации](catalog/locations/README.md);
 * [карты](catalog/maps/README.md);
 * [медали](catalog/medals/README.md);
+* [торговцы](catalog/merchants/README.md);
 * [растения](catalog/plants/README.md);
 * [квесты](catalog/quests/README.md);
 * [рецепты](catalog/recipes/README.md);
