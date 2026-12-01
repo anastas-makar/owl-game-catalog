@@ -1,0 +1,12 @@
+{
+  "templateId": "wandering-herbalist",
+  "name": "Странствующая травница",
+  "description": "Травница предлагает удивительные растения, диковинки и рецепты.",
+  "previewDescription": "Пришла странствующая травница",
+  "imageKey": "merchants/wandering-herbalist.webp",
+  "availableProductTypes": ["PLANTS", "RECIPES", "GARDEN_ITEMS"],
+  "pricePolicy": {
+    "firstPrice": 25,
+    "increasePerPurchase": 50
+  }
+}
