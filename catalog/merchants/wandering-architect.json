@@ -1,0 +1,12 @@
+{
+  "templateId": "wandering-architect",
+  "name": "Бродячий архитектор",
+  "description": "Прекрасные здания и удивительные локации.",
+  "previewDescription": "Пришёл бродячий архитектор",
+  "imageKey": "merchants/wandering-architect.webp",
+  "availableProductTypes": ["BUILDINGS", "LOCATIONS"],
+  "pricePolicy": {
+    "firstPrice": 100,
+    "increasePerPurchase": 100
+  }
+}

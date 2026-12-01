@@ -1,0 +1,12 @@
+{
+  "templateId": "adventurer",
+  "name": "Авантюристка",
+  "description": "Карты самых удивительных мест.",
+  "previewDescription": "Появилась авантюристка",
+  "imageKey": "merchants/adventurer.webp",
+  "availableProductTypes": ["MAPS"],
+  "pricePolicy": {
+    "firstPrice": 200,
+    "increasePerPurchase": 100
+  }
+}
