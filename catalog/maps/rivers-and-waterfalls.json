@@ -4,12 +4,21 @@
   "imageKey": "maps/rivers-and-waterfalls.webp",
   "locationSlots": [
     {
-      "slotId": "glade",
-      "x": 0.652,
-      "y": 0.480,
+      "slotId": "waterfall",
+      "x": 0.771,
+      "y": 0.448,
+      "mode": "RANDOM",
+      "allowedTypes": [
+        "WATERFALL"
+      ]
+    },
+    {
+      "slotId": "lake",
+      "x": 0.151,
+      "y": 0.594,
       "mode": "RANDOM",
       "requiredTags": [
-        "glade"
+        "pool"
       ]
     }
   ],

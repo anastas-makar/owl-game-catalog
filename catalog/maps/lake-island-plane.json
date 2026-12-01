@@ -4,12 +4,21 @@
   "imageKey": "maps/lake-island-plane.webp",
   "locationSlots": [
     {
-      "slotId": "glade",
-      "x": 0.652,
-      "y": 0.480,
+      "slotId": "pond",
+      "x": 0.543,
+      "y": 0.145,
       "mode": "RANDOM",
       "requiredTags": [
-        "glade"
+        "pond"
+      ]
+    },
+    {
+      "slotId": "forest",
+      "x": 0.147,
+      "y": 0.580,
+      "mode": "RANDOM",
+      "requiredTags": [
+        "forest"
       ]
     }
   ],

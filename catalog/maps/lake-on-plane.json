@@ -4,12 +4,21 @@
   "imageKey": "maps/lake-on-plane.webp",
   "locationSlots": [
     {
-      "slotId": "glade",
-      "x": 0.652,
-      "y": 0.480,
+      "slotId": "shore",
+      "x": 0.687,
+      "y": 0.542,
       "mode": "RANDOM",
       "requiredTags": [
-        "glade"
+        "shore"
+      ]
+    },
+    {
+      "slotId": "plain",
+      "x": 0.222,
+      "y": 0.191,
+      "mode": "RANDOM",
+      "requiredTags": [
+        "plain"
       ]
     }
   ],

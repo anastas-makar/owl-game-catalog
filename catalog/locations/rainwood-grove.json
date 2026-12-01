@@ -4,6 +4,7 @@
   "description": "Под кронами этой рощи всегда идёт мелкий тёплый дождь, даже в ясный день.",
   "imageKey": "locations/rainwood-grove.webp",
   "type": "PARK",
+  "tags": ["forest"],
   "buildPrice": null,
   "allowedAcquisitionSources": [],
   "scenes": [
