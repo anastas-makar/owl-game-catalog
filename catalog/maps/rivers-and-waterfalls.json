@@ -1,0 +1,55 @@
+{
+  "templateId": "rivers-and-waterfalls",
+  "name": "Край ручьёв и водопадов",
+  "imageKey": "maps/rivers-and-waterfalls.webp",
+  "locationSlots": [
+    {
+      "slotId": "waterfall",
+      "x": 0.771,
+      "y": 0.448,
+      "mode": "RANDOM",
+      "allowedTypes": [
+        "WATERFALL"
+      ]
+    },
+    {
+      "slotId": "lake",
+      "x": 0.151,
+      "y": 0.594,
+      "mode": "RANDOM",
+      "requiredTags": [
+        "pool"
+      ]
+    }
+  ],
+  "enemySlots": [
+    {
+      "slotId": "enemy-1",
+      "x": 0.38,
+      "y": 0.46,
+      "requiredTags": [
+        "bird"
+      ]
+    },
+    {
+      "slotId": "enemy-2",
+      "x": 0.61,
+      "y": 0.67,
+      "requiredTags": [
+        "snake"
+      ]
+    }
+  ],
+  "completionMedalTemplateId": "first-liberation",
+  "completionLootBundle": {
+    "gardenItemLoot": {
+      "templateIds": [
+        "garden-beehive"
+      ],
+      "amount": 1
+    },
+    "diamondLoot": {
+      "amount": 25
+    }
+  }
+}

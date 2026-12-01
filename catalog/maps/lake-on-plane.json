@@ -1,0 +1,55 @@
+{
+  "templateId": "lake-on-plane",
+  "name": "Озеро среди полей",
+  "imageKey": "maps/lake-on-plane.webp",
+  "locationSlots": [
+    {
+      "slotId": "shore",
+      "x": 0.687,
+      "y": 0.542,
+      "mode": "RANDOM",
+      "requiredTags": [
+        "shore"
+      ]
+    },
+    {
+      "slotId": "plain",
+      "x": 0.222,
+      "y": 0.191,
+      "mode": "RANDOM",
+      "requiredTags": [
+        "plain"
+      ]
+    }
+  ],
+  "enemySlots": [
+    {
+      "slotId": "enemy-1",
+      "x": 0.38,
+      "y": 0.46,
+      "requiredTags": [
+        "bird"
+      ]
+    },
+    {
+      "slotId": "enemy-2",
+      "x": 0.61,
+      "y": 0.67,
+      "requiredTags": [
+        "snake"
+      ]
+    }
+  ],
+  "completionMedalTemplateId": "first-liberation",
+  "completionLootBundle": {
+    "gardenItemLoot": {
+      "templateIds": [
+        "garden-beehive"
+      ],
+      "amount": 1
+    },
+    "diamondLoot": {
+      "amount": 25
+    }
+  }
+}

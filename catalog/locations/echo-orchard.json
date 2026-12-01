@@ -4,6 +4,7 @@
   "description": "Заброшенный фруктовый сад повторяет звуки с задержкой в несколько минут.",
   "imageKey": "locations/echo-orchard.webp",
   "type": "PARK",
+  "tags": ["plain"],
   "buildPrice": null,
   "allowedAcquisitionSources": [],
   "scenes": [

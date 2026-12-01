@@ -1,0 +1,12 @@
+{
+  "templateId": "wandering-craftswoman",
+  "name": "Бродячая мастерица",
+  "description": "Мебель и аксессуары для уютного дома.",
+  "previewDescription": "Пришла бродячая мастерица",
+  "imageKey": "merchants/wandering-craftswoman.webp",
+  "availableProductTypes": ["FURNITURE"],
+  "pricePolicy": {
+    "firstPrice": 75,
+    "increasePerPurchase": 25
+  }
+}

@@ -1,0 +1,11 @@
+{
+  "templateId": "wandering-merchant",
+  "name": "Бродячий торговец",
+  "description": "У торговца богатый ассортимент товаров на все случаи жизни.",
+  "previewDescription": "Пришёл бродячий торговец.",
+  "imageKey": "merchants/wandering-merchant.webp",
+  "pricePolicy": {
+    "firstPrice": 100,
+    "increasePerPurchase": 50
+  }
+}

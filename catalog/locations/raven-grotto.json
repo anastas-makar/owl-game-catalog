@@ -4,6 +4,7 @@
   "description": "Тёмный грот отмечен множеством царапин, похожих на птичьи следы.",
   "imageKey": "locations/raven-grotto.webp",
   "type": "CAVE",
+  "tags": ["forest"],
   "buildPrice": null,
   "allowedAcquisitionSources": [],
   "scenes": [
