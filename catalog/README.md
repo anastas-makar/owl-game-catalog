@@ -219,7 +219,7 @@ completionMedalTemplateId
 Установите зафиксированную для этого каталога версию пакета:
 
 ```bash
-python -m pip install "git+https://github.com/anastas-makar/owl-catalog-tools.git@v0.3.0"
+python -m pip install "git+https://github.com/anastas-makar/owl-catalog-tools.git@v0.3.1"
 ```
 
 Устанавливать пакет заново перед каждой проверкой не нужно.
