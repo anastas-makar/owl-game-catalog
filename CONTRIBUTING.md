@@ -2,7 +2,7 @@
 
 Этот документ предназначен прежде всего для владельца репозитория и разработчиков backend. Инструкции для авторов игрового контента находятся в [`catalog/README.md`](catalog/README.md) и в `README.md` соответствующих категорий.
 
-Версия схемы каталога задаётся константой `CATALOG_SCHEMA_VERSION` в пакете [`owl-catalog-tools`](https://github.com/anastas-makar/owl-catalog-tools). Версия самого валидатора выпускается отдельно. Каталоги устанавливают и в CI, и локально по закреплённому тегу `v0.3.0`; перед публикацией каталога сначала выпустите этот тег валидатора.
+Версия схемы каталога задаётся константой `CATALOG_SCHEMA_VERSION` в пакете [`owl-catalog-tools`](https://github.com/anastas-makar/owl-catalog-tools). Версия самого валидатора выпускается отдельно. Каталоги устанавливают и в CI, и локально по закреплённому тегу `v0.3.1`; перед публикацией каталога сначала выпустите этот тег валидатора.
 
 После первого production-релиза изменения структуры каталога, правил валидации и требований к контрибьюторам фиксируются в [`catalog/CHANGELOG.md`](catalog/CHANGELOG.md).
 
@@ -97,7 +97,7 @@ git checkout -b catalog/add-stone-fortress
 версию `owl-catalog-tools`, закреплённую для этого репозитория:
 
 ```bash
-python -m pip install "git+https://github.com/anastas-makar/owl-catalog-tools.git@v0.3.0"
+python -m pip install "git+https://github.com/anastas-makar/owl-catalog-tools.git@v0.3.1"
 ```
 
 Повторная установка нужна только при смене закреплённой версии инструмента.
