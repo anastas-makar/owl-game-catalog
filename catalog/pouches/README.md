@@ -9,7 +9,7 @@
 ```json
 {
   "templateId": "pouch1",
-  "imageKey": "pouches/pouch1.png",
+  "imageKey": "pouches/pouch1.webp",
   "tags": [
   "default"
   ]
@@ -18,7 +18,7 @@
 
 Имя файла должно совпадать с `templateId`: шаблон `pouch1` хранится в `pouch1.json`.
 
-`imageKey` — ключ объекта в S3 без начального `/`. Для стандартного набора используются ключи `pouches/pouch1.png` … `pouches/pouch32.png`.
+`imageKey` — ключ объекта в S3 без начального `/`. Для стандартного набора используются ключи `pouches/pouch1.webp` … `pouches/pouch32.webp`.
 
 ## Теги
 
