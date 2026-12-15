@@ -1,0 +1,8 @@
+{
+  "templateId": "perch",
+  "name": "Окунь",
+  "description": "Урожай из сада или пруда: окунь.",
+  "imageKey": "supplies/perch.webp",
+  "effectType": "HEAL",
+  "effectAmount": 20
+}

@@ -1,0 +1,15 @@
+{
+  "templateId": "perch-with-carrots-recipe",
+  "description": "Рецепт: окунь с морковью.",
+  "resultSupplyTemplateId": "perch-with-carrots",
+  "ingredients": [
+    {
+      "supplyTemplateId": "perch",
+      "amount": 1
+    },
+    {
+      "supplyTemplateId": "carrot",
+      "amount": 2
+    }
+  ]
+}

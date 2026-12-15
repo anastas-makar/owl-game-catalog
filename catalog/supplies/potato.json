@@ -1,0 +1,8 @@
+{
+  "templateId": "potato",
+  "name": "Картофель",
+  "description": "Свежие картофельные клубни.",
+  "imageKey": "supplies/potato.webp",
+  "effectType": "HEAL",
+  "effectAmount": 25
+}

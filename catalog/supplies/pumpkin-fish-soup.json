@@ -1,0 +1,8 @@
+{
+  "templateId": "pumpkin-fish-soup",
+  "name": "Тыквенный рыбный суп",
+  "description": "Сытный суп из камбалы и тыквы.",
+  "imageKey": "supplies/pumpkin-fish-soup.webp",
+  "effectType": "HEAL",
+  "effectAmount": 130
+}

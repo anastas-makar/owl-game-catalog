@@ -1,0 +1,9 @@
+{
+  "templateId": "watermelon-plant",
+  "name": "Арбуз",
+  "description": "Плети с полосатыми арбузами.",
+  "imageKey": "plants/watermelon-plant.webp",
+  "supplyTemplateId": "watermelon",
+  "supplyAmount": 3,
+  "seedAmount": 2
+}

@@ -1,0 +1,8 @@
+{
+  "templateId": "hogweed",
+  "name": "Борщевик",
+  "description": "Опасная трава, которую ценят алхимики.",
+  "imageKey": "supplies/hogweed.webp",
+  "effectType": "NO_EFFECT",
+  "effectAmount": 0
+}

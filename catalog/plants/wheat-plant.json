@@ -1,0 +1,9 @@
+{
+  "templateId": "wheat-plant",
+  "name": "Пшеница",
+  "description": "Злак с золотистыми колосьями.",
+  "imageKey": "plants/wheat-plant.webp",
+  "supplyTemplateId": "wheat",
+  "supplyAmount": 3,
+  "seedAmount": 2
+}

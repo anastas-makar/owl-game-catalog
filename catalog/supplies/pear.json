@@ -1,0 +1,8 @@
+{
+  "templateId": "pear",
+  "name": "Груши",
+  "description": "Урожай из сада или пруда: груши.",
+  "imageKey": "supplies/pear.webp",
+  "effectType": "HEAL",
+  "effectAmount": 20
+}

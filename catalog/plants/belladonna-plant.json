@@ -1,0 +1,9 @@
+{
+  "templateId": "belladonna-plant",
+  "name": "Белладонна",
+  "description": "Растение с фиолетовыми цветками и ядовитыми ягодами.",
+  "imageKey": "plants/belladonna-plant.webp",
+  "supplyTemplateId": "belladonna",
+  "supplyAmount": 2,
+  "seedAmount": 2
+}

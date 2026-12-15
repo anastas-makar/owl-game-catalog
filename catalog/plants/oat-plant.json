@@ -1,0 +1,9 @@
+{
+  "templateId": "oat-plant",
+  "name": "Овёс",
+  "description": "Злак с метёлками овсяных зёрен.",
+  "imageKey": "plants/oat-plant.webp",
+  "supplyTemplateId": "oats",
+  "supplyAmount": 3,
+  "seedAmount": 2
+}

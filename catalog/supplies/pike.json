@@ -1,0 +1,8 @@
+{
+  "templateId": "pike",
+  "name": "Щука",
+  "description": "Урожай из сада или пруда: щука.",
+  "imageKey": "supplies/pike.webp",
+  "effectType": "HEAL",
+  "effectAmount": 20
+}

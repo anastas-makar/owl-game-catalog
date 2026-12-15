@@ -1,0 +1,11 @@
+{
+  "templateId": "baked-apples-recipe",
+  "description": "Рецепт: печёные яблоки.",
+  "resultSupplyTemplateId": "baked-apples",
+  "ingredients": [
+    {
+      "supplyTemplateId": "apple",
+      "amount": 2
+    }
+  ]
+}

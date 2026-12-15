@@ -1,0 +1,10 @@
+{
+  "templateId": "apple-tree",
+  "name": "Яблоня",
+  "description": "Яблоня, приносящая спелые яблоки.",
+  "imageKey": "garden-items/apple-tree.webp",
+  "supplyTemplateId": "apple",
+  "supplyAmount": 3,
+  "itemType": "TREE",
+  "gardenType": "GARDEN"
+}

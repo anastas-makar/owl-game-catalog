@@ -1,0 +1,8 @@
+{
+  "templateId": "watermelon",
+  "name": "Арбуз",
+  "description": "Сладкая красная мякоть арбуза.",
+  "imageKey": "supplies/watermelon.webp",
+  "effectType": "HEAL",
+  "effectAmount": 30
+}

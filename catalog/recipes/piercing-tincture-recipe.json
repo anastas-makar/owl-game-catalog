@@ -1,0 +1,15 @@
+{
+  "templateId": "piercing-tincture-recipe",
+  "description": "Рецепт: пробирающая настойка.",
+  "resultSupplyTemplateId": "piercing-tincture",
+  "ingredients": [
+    {
+      "supplyTemplateId": "datura",
+      "amount": 1
+    },
+    {
+      "supplyTemplateId": "belladonna",
+      "amount": 1
+    }
+  ]
+}

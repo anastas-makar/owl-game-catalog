@@ -1,0 +1,15 @@
+{
+  "templateId": "orchard-compote-recipe",
+  "description": "Рецепт: яблочно-грушевый компот.",
+  "resultSupplyTemplateId": "orchard-compote",
+  "ingredients": [
+    {
+      "supplyTemplateId": "apple",
+      "amount": 2
+    },
+    {
+      "supplyTemplateId": "pear",
+      "amount": 1
+    }
+  ]
+}

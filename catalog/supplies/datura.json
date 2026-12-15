@@ -1,0 +1,8 @@
+{
+  "templateId": "datura",
+  "name": "Дурман",
+  "description": "Ядовитая трава для алхимических рецептов.",
+  "imageKey": "supplies/datura.webp",
+  "effectType": "NO_EFFECT",
+  "effectAmount": 0
+}

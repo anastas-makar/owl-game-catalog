@@ -1,0 +1,8 @@
+{
+  "templateId": "beet",
+  "name": "Свёкла",
+  "description": "Сладкий бордовый корнеплод.",
+  "imageKey": "supplies/beet.webp",
+  "effectType": "HEAL",
+  "effectAmount": 25
+}

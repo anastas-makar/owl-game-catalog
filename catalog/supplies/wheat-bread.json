@@ -1,0 +1,8 @@
+{
+  "templateId": "wheat-bread",
+  "name": "Пшеничный хлеб",
+  "description": "Свежий пшеничный хлеб на молоке.",
+  "imageKey": "supplies/wheat-bread.webp",
+  "effectType": "HEAL",
+  "effectAmount": 65
+}

@@ -1,0 +1,15 @@
+{
+  "templateId": "beet-soup-recipe",
+  "description": "Рецепт: свекольный суп.",
+  "resultSupplyTemplateId": "beet-soup",
+  "ingredients": [
+    {
+      "supplyTemplateId": "beet",
+      "amount": 2
+    },
+    {
+      "supplyTemplateId": "milk",
+      "amount": 1
+    }
+  ]
+}

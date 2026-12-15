@@ -1,0 +1,8 @@
+{
+  "templateId": "cucumber",
+  "name": "Огурец",
+  "description": "Свежий хрустящий огурец.",
+  "imageKey": "supplies/cucumber.webp",
+  "effectType": "HEAL",
+  "effectAmount": 20
+}

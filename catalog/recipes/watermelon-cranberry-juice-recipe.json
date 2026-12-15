@@ -1,0 +1,15 @@
+{
+  "templateId": "watermelon-cranberry-juice-recipe",
+  "description": "Рецепт: арбузно-клюквенный сок.",
+  "resultSupplyTemplateId": "watermelon-cranberry-juice",
+  "ingredients": [
+    {
+      "supplyTemplateId": "watermelon",
+      "amount": 2
+    },
+    {
+      "supplyTemplateId": "cranberry",
+      "amount": 1
+    }
+  ]
+}

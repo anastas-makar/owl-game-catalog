@@ -1,0 +1,8 @@
+{
+  "templateId": "pumpkin",
+  "name": "Тыква",
+  "description": "Спелая оранжевая тыква.",
+  "imageKey": "supplies/pumpkin.webp",
+  "effectType": "HEAL",
+  "effectAmount": 35
+}

@@ -1,0 +1,8 @@
+{
+  "templateId": "tropical-fish",
+  "name": "Тропическая рыба",
+  "description": "Урожай из сада или пруда: тропическая рыба.",
+  "imageKey": "supplies/tropical-fish.webp",
+  "effectType": "HEAL",
+  "effectAmount": 20
+}

@@ -1,0 +1,8 @@
+{
+  "templateId": "carp-with-rice",
+  "name": "Карп с рисом",
+  "description": "Сытное блюдо из карпа и риса.",
+  "imageKey": "supplies/carp-with-rice.webp",
+  "effectType": "HEAL",
+  "effectAmount": 100
+}

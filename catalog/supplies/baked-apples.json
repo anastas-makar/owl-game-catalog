@@ -1,0 +1,8 @@
+{
+  "templateId": "baked-apples",
+  "name": "Печёные яблоки",
+  "description": "Мягкие ароматные печёные яблоки.",
+  "imageKey": "supplies/baked-apples.webp",
+  "effectType": "HEAL",
+  "effectAmount": 55
+}

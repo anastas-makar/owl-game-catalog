@@ -1,0 +1,9 @@
+{
+  "templateId": "tomato-plant",
+  "name": "Помидор",
+  "description": "Куст с сочными красными помидорами.",
+  "imageKey": "plants/tomato-plant.webp",
+  "supplyTemplateId": "tomato",
+  "supplyAmount": 3,
+  "seedAmount": 2
+}

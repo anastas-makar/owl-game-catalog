@@ -1,0 +1,8 @@
+{
+  "templateId": "rice",
+  "name": "Рис",
+  "description": "Рисовое зерно для готовки.",
+  "imageKey": "supplies/rice.webp",
+  "effectType": "HEAL",
+  "effectAmount": 15
+}

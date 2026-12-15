@@ -1,0 +1,9 @@
+{
+  "templateId": "potato-plant",
+  "name": "Картофель",
+  "description": "Куст картофеля с клубнями под землёй.",
+  "imageKey": "plants/potato-plant.webp",
+  "supplyTemplateId": "potato",
+  "supplyAmount": 3,
+  "seedAmount": 2
+}

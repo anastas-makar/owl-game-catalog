@@ -1,0 +1,15 @@
+{
+  "templateId": "pike-with-tomatoes-recipe",
+  "description": "Рецепт: щука с помидорами.",
+  "resultSupplyTemplateId": "pike-with-tomatoes",
+  "ingredients": [
+    {
+      "supplyTemplateId": "pike",
+      "amount": 1
+    },
+    {
+      "supplyTemplateId": "tomato",
+      "amount": 2
+    }
+  ]
+}

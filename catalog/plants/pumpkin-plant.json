@@ -1,0 +1,9 @@
+{
+  "templateId": "pumpkin-plant",
+  "name": "Тыква",
+  "description": "Плетистое растение с крупными оранжевыми плодами.",
+  "imageKey": "plants/pumpkin-plant.webp",
+  "supplyTemplateId": "pumpkin",
+  "supplyAmount": 3,
+  "seedAmount": 2
+}

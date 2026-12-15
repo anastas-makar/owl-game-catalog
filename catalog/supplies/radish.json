@@ -1,0 +1,8 @@
+{
+  "templateId": "radish",
+  "name": "Редис",
+  "description": "Хрустящий красный редис.",
+  "imageKey": "supplies/radish.webp",
+  "effectType": "HEAL",
+  "effectAmount": 20
+}

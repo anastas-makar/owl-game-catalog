@@ -1,0 +1,9 @@
+{
+  "templateId": "cucumber-plant",
+  "name": "Огурец",
+  "description": "Плети с хрустящими зелёными огурцами.",
+  "imageKey": "plants/cucumber-plant.webp",
+  "supplyTemplateId": "cucumber",
+  "supplyAmount": 3,
+  "seedAmount": 2
+}

@@ -1,0 +1,15 @@
+{
+  "templateId": "cucumber-tomato-salad-recipe",
+  "description": "Рецепт: огуречно-томатный салат.",
+  "resultSupplyTemplateId": "cucumber-tomato-salad",
+  "ingredients": [
+    {
+      "supplyTemplateId": "cucumber",
+      "amount": 2
+    },
+    {
+      "supplyTemplateId": "tomato",
+      "amount": 1
+    }
+  ]
+}

@@ -1,0 +1,8 @@
+{
+  "templateId": "scorching-tincture",
+  "name": "Жарящая настойка",
+  "description": "Янтарная настойка обжигает врага магическим жаром.",
+  "imageKey": "supplies/scorching-tincture.webp",
+  "effectType": "DAMAGE",
+  "effectAmount": 170
+}

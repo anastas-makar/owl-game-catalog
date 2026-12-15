@@ -1,0 +1,8 @@
+{
+  "templateId": "buttercup",
+  "name": "Лютик",
+  "description": "Ядовитый цветок для алхимических рецептов.",
+  "imageKey": "supplies/buttercup.webp",
+  "effectType": "NO_EFFECT",
+  "effectAmount": 0
+}

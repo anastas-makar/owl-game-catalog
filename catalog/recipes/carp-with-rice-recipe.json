@@ -1,0 +1,15 @@
+{
+  "templateId": "carp-with-rice-recipe",
+  "description": "Рецепт: карп с рисом.",
+  "resultSupplyTemplateId": "carp-with-rice",
+  "ingredients": [
+    {
+      "supplyTemplateId": "carp",
+      "amount": 1
+    },
+    {
+      "supplyTemplateId": "rice",
+      "amount": 2
+    }
+  ]
+}

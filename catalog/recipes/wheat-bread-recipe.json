@@ -1,0 +1,15 @@
+{
+  "templateId": "wheat-bread-recipe",
+  "description": "Рецепт: пшеничный хлеб.",
+  "resultSupplyTemplateId": "wheat-bread",
+  "ingredients": [
+    {
+      "supplyTemplateId": "wheat",
+      "amount": 2
+    },
+    {
+      "supplyTemplateId": "milk",
+      "amount": 1
+    }
+  ]
+}

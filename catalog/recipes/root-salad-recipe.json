@@ -1,0 +1,15 @@
+{
+  "templateId": "root-salad-recipe",
+  "description": "Рецепт: салат из корнеплодов.",
+  "resultSupplyTemplateId": "root-salad",
+  "ingredients": [
+    {
+      "supplyTemplateId": "radish",
+      "amount": 2
+    },
+    {
+      "supplyTemplateId": "carrot",
+      "amount": 1
+    }
+  ]
+}
