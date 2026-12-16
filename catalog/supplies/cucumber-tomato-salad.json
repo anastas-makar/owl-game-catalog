@@ -1,0 +1,8 @@
+{
+  "templateId": "cucumber-tomato-salad",
+  "name": "Огуречно-томатный салат",
+  "description": "Свежий салат из огурцов и помидоров.",
+  "imageKey": "supplies/cucumber-tomato-salad.webp",
+  "effectType": "HEAL",
+  "effectAmount": 65
+}

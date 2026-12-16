@@ -1,0 +1,10 @@
+{
+  "templateId": "lotus-plant",
+  "name": "Лотос",
+  "description": "Розовый водный цветок.",
+  "imageKey": "garden-items/lotus-plant.webp",
+  "supplyTemplateId": "lotus",
+  "supplyAmount": 1,
+  "itemType": "WATER_PLANT",
+  "gardenType": "POOL"
+}

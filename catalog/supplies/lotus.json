@@ -1,0 +1,8 @@
+{
+  "templateId": "lotus",
+  "name": "Цветок лотоса",
+  "description": "Урожай из сада или пруда: цветок лотоса.",
+  "imageKey": "supplies/lotus.webp",
+  "effectType": "NO_EFFECT",
+  "effectAmount": 0
+}

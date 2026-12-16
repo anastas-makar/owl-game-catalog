@@ -1,0 +1,8 @@
+{
+  "templateId": "oat-porridge",
+  "name": "Овсяная каша",
+  "description": "Молочная каша из овса.",
+  "imageKey": "supplies/oat-porridge.webp",
+  "effectType": "HEAL",
+  "effectAmount": 60
+}

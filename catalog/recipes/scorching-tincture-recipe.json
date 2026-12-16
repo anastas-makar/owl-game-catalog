@@ -1,0 +1,15 @@
+{
+  "templateId": "scorching-tincture-recipe",
+  "description": "Рецепт: жарящая настойка.",
+  "resultSupplyTemplateId": "scorching-tincture",
+  "ingredients": [
+    {
+      "supplyTemplateId": "buttercup",
+      "amount": 1
+    },
+    {
+      "supplyTemplateId": "herb-paris",
+      "amount": 1
+    }
+  ]
+}

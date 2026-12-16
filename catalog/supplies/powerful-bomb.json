@@ -1,0 +1,8 @@
+{
+  "templateId": "powerful-bomb",
+  "name": "Мощная бомба",
+  "description": "Магическая бомба с сильным уроном.",
+  "imageKey": "supplies/powerful-bomb.webp",
+  "effectType": "DAMAGE",
+  "effectAmount": 250
+}

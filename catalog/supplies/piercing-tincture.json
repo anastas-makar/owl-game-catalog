@@ -1,0 +1,8 @@
+{
+  "templateId": "piercing-tincture",
+  "name": "Пробирающая настойка",
+  "description": "Тёмная алхимическая настойка наносит урон врагу.",
+  "imageKey": "supplies/piercing-tincture.webp",
+  "effectType": "DAMAGE",
+  "effectAmount": 120
+}

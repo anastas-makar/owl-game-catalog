@@ -1,0 +1,8 @@
+{
+  "templateId": "belladonna",
+  "name": "Белладонна",
+  "description": "Ядовитые ягоды белладонны.",
+  "imageKey": "supplies/belladonna.webp",
+  "effectType": "NO_EFFECT",
+  "effectAmount": 0
+}

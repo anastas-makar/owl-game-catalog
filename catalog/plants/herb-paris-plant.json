@@ -1,0 +1,9 @@
+{
+  "templateId": "herb-paris-plant",
+  "name": "Вороний глаз",
+  "description": "Лесная трава с тёмной ягодой и четырьмя листьями.",
+  "imageKey": "plants/herb-paris-plant.webp",
+  "supplyTemplateId": "herb-paris",
+  "supplyAmount": 2,
+  "seedAmount": 2
+}

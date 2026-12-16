@@ -1,0 +1,8 @@
+{
+  "templateId": "watermelon-cranberry-juice",
+  "name": "Арбузно-клюквенный сок",
+  "description": "Освежающий сладкий сок с кислинкой.",
+  "imageKey": "supplies/watermelon-cranberry-juice.webp",
+  "effectType": "HEAL",
+  "effectAmount": 70
+}

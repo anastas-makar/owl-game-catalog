@@ -1,0 +1,8 @@
+{
+  "templateId": "apple",
+  "name": "Яблоки",
+  "description": "Урожай из сада или пруда: яблоки.",
+  "imageKey": "supplies/apple.webp",
+  "effectType": "HEAL",
+  "effectAmount": 20
+}

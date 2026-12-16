@@ -1,0 +1,9 @@
+{
+  "templateId": "radish-plant",
+  "name": "Редис",
+  "description": "Невысокое растение с красными корнеплодами.",
+  "imageKey": "plants/radish-plant.webp",
+  "supplyTemplateId": "radish",
+  "supplyAmount": 3,
+  "seedAmount": 2
+}

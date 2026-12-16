@@ -1,0 +1,15 @@
+{
+  "templateId": "pumpkin-fish-soup-recipe",
+  "description": "Рецепт: тыквенный рыбный суп.",
+  "resultSupplyTemplateId": "pumpkin-fish-soup",
+  "ingredients": [
+    {
+      "supplyTemplateId": "flounder",
+      "amount": 1
+    },
+    {
+      "supplyTemplateId": "pumpkin",
+      "amount": 2
+    }
+  ]
+}

@@ -1,0 +1,9 @@
+{
+  "templateId": "beet-plant",
+  "name": "Свёкла",
+  "description": "Растение с бордовыми корнеплодами.",
+  "imageKey": "plants/beet-plant.webp",
+  "supplyTemplateId": "beet",
+  "supplyAmount": 3,
+  "seedAmount": 2
+}

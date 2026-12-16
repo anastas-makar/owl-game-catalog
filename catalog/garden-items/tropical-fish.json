@@ -1,0 +1,10 @@
+{
+  "templateId": "tropical-fish",
+  "name": "Тропические рыбки",
+  "description": "Яркие рыбки, живущие в пруду.",
+  "imageKey": "garden-items/tropical-fish.webp",
+  "supplyTemplateId": "tropical-fish",
+  "supplyAmount": 1,
+  "itemType": "FISH",
+  "gardenType": "POOL"
+}

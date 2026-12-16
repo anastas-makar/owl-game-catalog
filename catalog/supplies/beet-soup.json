@@ -1,0 +1,8 @@
+{
+  "templateId": "beet-soup",
+  "name": "Свекольный суп",
+  "description": "Тёплый суп из свёклы и молока.",
+  "imageKey": "supplies/beet-soup.webp",
+  "effectType": "HEAL",
+  "effectAmount": 80
+}

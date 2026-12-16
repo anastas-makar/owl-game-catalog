@@ -1,0 +1,9 @@
+{
+  "templateId": "datura-plant",
+  "name": "Дурман",
+  "description": "Цветущее растение с ядовитыми частями.",
+  "imageKey": "plants/datura-plant.webp",
+  "supplyTemplateId": "datura",
+  "supplyAmount": 2,
+  "seedAmount": 2
+}

@@ -1,0 +1,9 @@
+{
+  "templateId": "buttercup-plant",
+  "name": "Лютик",
+  "description": "Трава с яркими жёлтыми цветками.",
+  "imageKey": "plants/buttercup-plant.webp",
+  "supplyTemplateId": "buttercup",
+  "supplyAmount": 2,
+  "seedAmount": 2
+}

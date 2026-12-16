@@ -1,0 +1,9 @@
+{
+  "templateId": "hogweed-plant",
+  "name": "Борщевик",
+  "description": "Высокое растение с белыми зонтиками соцветий.",
+  "imageKey": "plants/hogweed-plant.webp",
+  "supplyTemplateId": "hogweed",
+  "supplyAmount": 2,
+  "seedAmount": 2
+}

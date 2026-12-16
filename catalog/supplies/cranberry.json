@@ -1,0 +1,8 @@
+{
+  "templateId": "cranberry",
+  "name": "Клюква",
+  "description": "Кисло-сладкие красные ягоды.",
+  "imageKey": "supplies/cranberry.webp",
+  "effectType": "HEAL",
+  "effectAmount": 20
+}

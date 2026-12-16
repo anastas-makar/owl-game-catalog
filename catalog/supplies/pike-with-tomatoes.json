@@ -1,0 +1,8 @@
+{
+  "templateId": "pike-with-tomatoes",
+  "name": "Щука с помидорами",
+  "description": "Щука, запечённая с помидорами.",
+  "imageKey": "supplies/pike-with-tomatoes.webp",
+  "effectType": "HEAL",
+  "effectAmount": 110
+}

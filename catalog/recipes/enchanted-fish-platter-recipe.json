@@ -1,0 +1,15 @@
+{
+  "templateId": "enchanted-fish-platter-recipe",
+  "description": "Рецепт: зачарованная рыба.",
+  "resultSupplyTemplateId": "enchanted-fish-platter",
+  "ingredients": [
+    {
+      "supplyTemplateId": "tropical-fish",
+      "amount": 1
+    },
+    {
+      "supplyTemplateId": "lotus",
+      "amount": 1
+    }
+  ]
+}

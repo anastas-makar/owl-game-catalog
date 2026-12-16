@@ -1,0 +1,15 @@
+{
+  "templateId": "powerful-bomb-recipe",
+  "description": "Рецепт: мощная бомба.",
+  "resultSupplyTemplateId": "powerful-bomb",
+  "ingredients": [
+    {
+      "supplyTemplateId": "potato",
+      "amount": 2
+    },
+    {
+      "supplyTemplateId": "hogweed",
+      "amount": 1
+    }
+  ]
+}

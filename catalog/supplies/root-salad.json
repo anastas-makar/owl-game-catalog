@@ -1,0 +1,8 @@
+{
+  "templateId": "root-salad",
+  "name": "Салат из корнеплодов",
+  "description": "Хрустящий салат из редиса и моркови.",
+  "imageKey": "supplies/root-salad.webp",
+  "effectType": "HEAL",
+  "effectAmount": 75
+}

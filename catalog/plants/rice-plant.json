@@ -1,0 +1,9 @@
+{
+  "templateId": "rice-plant",
+  "name": "Рис",
+  "description": "Злак с золотистыми метёлками риса.",
+  "imageKey": "plants/rice-plant.webp",
+  "supplyTemplateId": "rice",
+  "supplyAmount": 3,
+  "seedAmount": 2
+}

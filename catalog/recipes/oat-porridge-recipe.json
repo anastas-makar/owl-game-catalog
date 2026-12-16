@@ -1,0 +1,15 @@
+{
+  "templateId": "oat-porridge-recipe",
+  "description": "Рецепт: овсяная каша.",
+  "resultSupplyTemplateId": "oat-porridge",
+  "ingredients": [
+    {
+      "supplyTemplateId": "oats",
+      "amount": 2
+    },
+    {
+      "supplyTemplateId": "milk",
+      "amount": 1
+    }
+  ]
+}

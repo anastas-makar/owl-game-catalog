@@ -1,0 +1,10 @@
+{
+  "templateId": "pond-pike",
+  "name": "Щуки",
+  "description": "Хищные щуки, живущие в пруду.",
+  "imageKey": "garden-items/pond-pike.webp",
+  "supplyTemplateId": "pike",
+  "supplyAmount": 1,
+  "itemType": "FISH",
+  "gardenType": "POOL"
+}

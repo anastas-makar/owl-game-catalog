@@ -1,0 +1,9 @@
+{
+  "templateId": "cranberry-plant",
+  "name": "Клюква",
+  "description": "Низкий куст с красными ягодами.",
+  "imageKey": "plants/cranberry-plant.webp",
+  "supplyTemplateId": "cranberry",
+  "supplyAmount": 3,
+  "seedAmount": 2
+}

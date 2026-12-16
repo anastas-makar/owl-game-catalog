@@ -1,0 +1,10 @@
+{
+  "templateId": "pond-perch",
+  "name": "Окуни",
+  "description": "Полосатые окуни, живущие в пруду.",
+  "imageKey": "garden-items/pond-perch.webp",
+  "supplyTemplateId": "perch",
+  "supplyAmount": 1,
+  "itemType": "FISH",
+  "gardenType": "POOL"
+}

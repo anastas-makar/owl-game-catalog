@@ -1,0 +1,8 @@
+{
+  "templateId": "oats",
+  "name": "Овёс",
+  "description": "Овсяное зерно для сытной каши.",
+  "imageKey": "supplies/oats.webp",
+  "effectType": "HEAL",
+  "effectAmount": 15
+}

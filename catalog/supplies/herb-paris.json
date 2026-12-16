@@ -1,0 +1,8 @@
+{
+  "templateId": "herb-paris",
+  "name": "Вороний глаз",
+  "description": "Ядовитая ягода из леса.",
+  "imageKey": "supplies/herb-paris.webp",
+  "effectType": "NO_EFFECT",
+  "effectAmount": 0
+}

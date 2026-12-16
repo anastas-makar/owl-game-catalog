@@ -1,0 +1,8 @@
+{
+  "templateId": "enchanted-fish-platter",
+  "name": "Зачарованная рыба",
+  "description": "Сказочное рыбное блюдо с цветком лотоса.",
+  "imageKey": "supplies/enchanted-fish-platter.webp",
+  "effectType": "HEAL",
+  "effectAmount": 140
+}

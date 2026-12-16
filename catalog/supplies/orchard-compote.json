@@ -1,0 +1,8 @@
+{
+  "templateId": "orchard-compote",
+  "name": "Яблочно-грушевый компот",
+  "description": "Ароматный компот из яблок и груш.",
+  "imageKey": "supplies/orchard-compote.webp",
+  "effectType": "HEAL",
+  "effectAmount": 75
+}

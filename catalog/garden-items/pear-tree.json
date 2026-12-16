@@ -1,0 +1,10 @@
+{
+  "templateId": "pear-tree",
+  "name": "Груша",
+  "description": "Грушевое дерево со сладкими плодами.",
+  "imageKey": "garden-items/pear-tree.webp",
+  "supplyTemplateId": "pear",
+  "supplyAmount": 3,
+  "itemType": "TREE",
+  "gardenType": "GARDEN"
+}
