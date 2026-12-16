@@ -1,0 +1,8 @@
+{
+  "templateId": "empress-perfume",
+  "name": "Духи императрицы",
+  "description": "Розовое зелье с обжигающим магическим эффектом.",
+  "imageKey": "supplies/empress-perfume.webp",
+  "effectType": "DAMAGE",
+  "effectAmount": 270
+}

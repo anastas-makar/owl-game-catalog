@@ -1,0 +1,8 @@
+{
+  "templateId": "sunspots",
+  "name": "Солнечные пятна",
+  "description": "Золотистое зелье, оставляющее на враге вспышки магического жара.",
+  "imageKey": "supplies/sunspots.webp",
+  "effectType": "DAMAGE",
+  "effectAmount": 250
+}

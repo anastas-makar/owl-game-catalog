@@ -1,0 +1,8 @@
+{
+  "templateId": "burning-borscht",
+  "name": "Пылающий борщ",
+  "description": "Ярко-красное зелье, вспыхивающее магическим огнём при ударе.",
+  "imageKey": "supplies/burning-borscht.webp",
+  "effectType": "DAMAGE",
+  "effectAmount": 370
+}
