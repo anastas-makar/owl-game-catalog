@@ -1,0 +1,8 @@
+{
+  "templateId": "roar-of-sirens",
+  "name": "Рёв сирен",
+  "description": "Морское зелье, чей магический рёв поражает врага.",
+  "imageKey": "supplies/roar-of-sirens.webp",
+  "effectType": "DAMAGE",
+  "effectAmount": 390
+}

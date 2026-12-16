@@ -1,0 +1,8 @@
+{
+  "templateId": "cold-beauty",
+  "name": "Холодная красавица",
+  "description": "Ледяное зелье, наносящее врагу магический урон.",
+  "imageKey": "supplies/cold-beauty.webp",
+  "effectType": "DAMAGE",
+  "effectAmount": 220
+}

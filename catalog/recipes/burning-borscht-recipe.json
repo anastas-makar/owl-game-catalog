@@ -1,0 +1,15 @@
+{
+  "templateId": "burning-borscht-recipe",
+  "description": "Рецепт: пылающий борщ.",
+  "resultSupplyTemplateId": "burning-borscht",
+  "ingredients": [
+    {
+      "supplyTemplateId": "scorching-tincture",
+      "amount": 1
+    },
+    {
+      "supplyTemplateId": "hogweed",
+      "amount": 1
+    }
+  ]
+}

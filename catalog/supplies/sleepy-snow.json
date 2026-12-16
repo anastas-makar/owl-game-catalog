@@ -1,0 +1,8 @@
+{
+  "templateId": "sleepy-snow",
+  "name": "Сонный снег",
+  "description": "Снежно-сиреневое зелье с сильным ледяным магическим уроном.",
+  "imageKey": "supplies/sleepy-snow.webp",
+  "effectType": "DAMAGE",
+  "effectAmount": 320
+}

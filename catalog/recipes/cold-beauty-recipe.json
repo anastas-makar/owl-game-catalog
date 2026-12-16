@@ -1,0 +1,15 @@
+{
+  "templateId": "cold-beauty-recipe",
+  "description": "Рецепт: холодная красавица.",
+  "resultSupplyTemplateId": "cold-beauty",
+  "ingredients": [
+    {
+      "supplyTemplateId": "piercing-tincture",
+      "amount": 1
+    },
+    {
+      "supplyTemplateId": "belladonna",
+      "amount": 1
+    }
+  ]
+}

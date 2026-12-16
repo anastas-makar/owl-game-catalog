@@ -1,0 +1,15 @@
+{
+  "templateId": "empress-perfume-recipe",
+  "description": "Рецепт: духи императрицы.",
+  "resultSupplyTemplateId": "empress-perfume",
+  "ingredients": [
+    {
+      "supplyTemplateId": "scorching-tincture",
+      "amount": 1
+    },
+    {
+      "supplyTemplateId": "lotus",
+      "amount": 1
+    }
+  ]
+}

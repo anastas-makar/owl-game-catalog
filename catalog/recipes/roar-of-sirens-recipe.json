@@ -1,0 +1,15 @@
+{
+  "templateId": "roar-of-sirens-recipe",
+  "description": "Рецепт: рёв сирен.",
+  "resultSupplyTemplateId": "roar-of-sirens",
+  "ingredients": [
+    {
+      "supplyTemplateId": "powerful-bomb",
+      "amount": 1
+    },
+    {
+      "supplyTemplateId": "lotus",
+      "amount": 1
+    }
+  ]
+}

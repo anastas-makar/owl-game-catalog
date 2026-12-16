@@ -1,0 +1,15 @@
+{
+  "templateId": "sunspots-recipe",
+  "description": "Рецепт: солнечные пятна.",
+  "resultSupplyTemplateId": "sunspots",
+  "ingredients": [
+    {
+      "supplyTemplateId": "scorching-tincture",
+      "amount": 1
+    },
+    {
+      "supplyTemplateId": "buttercup",
+      "amount": 1
+    }
+  ]
+}
