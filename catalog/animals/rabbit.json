@@ -1,0 +1,6 @@
+{
+  "templateId": "rabbit",
+  "kind": "кролик",
+  "initialDisplayName": "Ушастый кролик",
+  "imageKey": "animals/rabbit.webp"
+}

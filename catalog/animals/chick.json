@@ -1,0 +1,6 @@
+{
+  "templateId": "chick",
+  "kind": "птенец",
+  "initialDisplayName": "Любопытный птенец",
+  "imageKey": "animals/chick.webp"
+}

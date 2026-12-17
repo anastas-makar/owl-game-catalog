@@ -1,0 +1,6 @@
+{
+  "templateId": "tiger",
+  "kind": "тигр",
+  "initialDisplayName": "Полосатый тигр",
+  "imageKey": "animals/tiger.webp"
+}
