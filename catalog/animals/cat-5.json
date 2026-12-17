@@ -1,0 +1,6 @@
+{
+  "templateId": "cat-5",
+  "kind": "кошка",
+  "initialDisplayName": "Тихая кошка",
+  "imageKey": "animals/cat-5.webp"
+}

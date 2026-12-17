@@ -1,0 +1,6 @@
+{
+  "templateId": "rooster",
+  "kind": "петух",
+  "initialDisplayName": "Пёстрый петух",
+  "imageKey": "animals/rooster.webp"
+}

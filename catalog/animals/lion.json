@@ -1,0 +1,6 @@
+{
+  "templateId": "lion",
+  "kind": "лев",
+  "initialDisplayName": "Золотогривый лев",
+  "imageKey": "animals/lion.webp"
+}
