@@ -1,7 +1,7 @@
 {
   "templateId": "forest-lantern",
   "name": "Лесной фонарь",
-  "imageKey": "furniture/forest-lantern.png",
+  "imageKey": "furniture/forest-lantern.webp",
   "price": 7,
   "height": 0.150,
   "width": 0.125,

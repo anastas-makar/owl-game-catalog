@@ -1,7 +1,7 @@
 {
   "templateId": "wooden-chair",
   "name": "Деревянный стул",
-  "imageKey": "furniture/wooden-chair.png",
+  "imageKey": "furniture/wooden-chair.webp",
   "price": 10,
   "height": 0.250,
   "width": 0.250,

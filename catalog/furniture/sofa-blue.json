@@ -1,0 +1,9 @@
+{
+  "templateId": "sofa-blue",
+  "name": "Синий диван",
+  "imageKey": "furniture/sofa-blue.webp",
+  "price": 45,
+  "height": 0.194,
+  "width": 0.300,
+  "type": "OTHER"
+}

@@ -1,7 +1,7 @@
 {
   "templateId": "brass-telescope",
   "name": "Латунная подзорная труба",
-  "imageKey": "furniture/brass-telescope.png",
+  "imageKey": "furniture/brass-telescope.webp",
   "price": 10,
   "height": 0.133,
   "width": 0.200,

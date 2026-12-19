@@ -1,7 +1,7 @@
 {
   "templateId": "tree-ring-table",
   "name": "Столик «Годичные кольца»",
-  "imageKey": "furniture/tree-ring-table.png",
+  "imageKey": "furniture/tree-ring-table.webp",
   "price": 20,
   "height": 0.200,
   "width": 0.200,

@@ -1,7 +1,7 @@
 {
   "templateId": "mosaic-fragment",
   "name": "Фрагмент старой мозаики",
-  "imageKey": "furniture/mosaic-fragment.png",
+  "imageKey": "furniture/mosaic-fragment.webp",
   "price": 20,
   "height": 0.200,
   "width": 0.200,

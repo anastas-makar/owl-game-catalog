@@ -1,7 +1,7 @@
 {
   "templateId": "crystal-bell",
   "name": "Хрустальный колокольчик",
-  "imageKey": "furniture/crystal-bell.png",
+  "imageKey": "furniture/crystal-bell.webp",
   "price": 10,
   "height": 0.150,
   "width": 0.100,

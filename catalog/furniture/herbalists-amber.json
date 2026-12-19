@@ -1,7 +1,7 @@
 {
   "templateId": "herbalists-amber",
   "name": "Янтарь травника",
-  "imageKey": "furniture/herbalists-amber.png",
+  "imageKey": "furniture/herbalists-amber.webp",
   "price": 5,
   "height": 0.100,
   "width": 0.100,

@@ -1,7 +1,7 @@
 {
   "templateId": "copper-weather-vane",
   "name": "Медный флюгер",
-  "imageKey": "furniture/copper-weather-vane.png",
+  "imageKey": "furniture/copper-weather-vane.webp",
   "price": 20,
   "height": 0.150,
   "width": 0.100,

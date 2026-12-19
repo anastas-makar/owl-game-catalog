@@ -1,7 +1,7 @@
 {
   "templateId": "captured-sunbeam",
   "name": "Пойманный солнечный луч",
-  "imageKey": "furniture/captured-sunbeam.png",
+  "imageKey": "furniture/captured-sunbeam.webp",
   "price": 10,
   "height": 0.150,
   "width": 0.150,

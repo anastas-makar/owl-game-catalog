@@ -1,7 +1,7 @@
 {
   "templateId": "floating-river-stone",
   "name": "Парящий речной камень",
-  "imageKey": "furniture/floating-river-stone.png",
+  "imageKey": "furniture/floating-river-stone.webp",
   "price": 1,
   "height": 0.100,
   "width": 0.150,
