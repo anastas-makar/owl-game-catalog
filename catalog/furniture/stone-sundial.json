@@ -1,7 +1,7 @@
 {
   "templateId": "stone-sundial",
   "name": "Каменные солнечные часы",
-  "imageKey": "furniture/stone-sundial.png",
+  "imageKey": "furniture/stone-sundial.webp",
   "price": 5,
   "height": 0.150,
   "width": 0.150,

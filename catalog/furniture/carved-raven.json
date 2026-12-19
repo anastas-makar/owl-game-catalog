@@ -1,7 +1,7 @@
 {
   "templateId": "carved-raven",
   "name": "Резной ворон",
-  "imageKey": "furniture/carved-raven.png",
+  "imageKey": "furniture/carved-raven.webp",
   "price": 5,
   "height": 0.150,
   "width": 0.125,

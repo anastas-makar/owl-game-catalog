@@ -1,7 +1,7 @@
 {
   "templateId": "porcelain-lantern",
   "name": "Фарфоровый фонарь",
-  "imageKey": "furniture/porcelain-lantern.png",
+  "imageKey": "furniture/porcelain-lantern.webp",
   "price": 5,
   "height": 0.200,
   "width": 0.200,

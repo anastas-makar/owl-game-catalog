@@ -1,7 +1,7 @@
 {
   "templateId": "old-station-clock",
   "name": "Станционные часы",
-  "imageKey": "furniture/old-station-clock.png",
+  "imageKey": "furniture/old-station-clock.webp",
   "price": 10,
   "height": 0.200,
   "width": 0.200,

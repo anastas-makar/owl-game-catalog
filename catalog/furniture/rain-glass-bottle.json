@@ -1,7 +1,7 @@
 {
   "templateId": "rain-glass-bottle",
   "name": "Бутыль с вечным дождём",
-  "imageKey": "furniture/rain-glass-bottle.png",
+  "imageKey": "furniture/rain-glass-bottle.webp",
   "price": 5,
   "height": 0.150,
   "width": 0.150,

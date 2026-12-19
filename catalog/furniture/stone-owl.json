@@ -1,7 +1,7 @@
 {
   "templateId": "stone-owl",
   "name": "Каменная сова",
-  "imageKey": "furniture/stone-owl.png",
+  "imageKey": "furniture/stone-owl.webp",
   "price": 5,
   "height": 0.150,
   "width": 0.150,

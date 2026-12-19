@@ -1,0 +1,9 @@
+{
+  "templateId": "sofa-green",
+  "name": "Зелёный диван",
+  "imageKey": "furniture/sofa.webp",
+  "price": 45,
+  "height": 0.194,
+  "width": 0.300,
+  "type": "OTHER"
+}

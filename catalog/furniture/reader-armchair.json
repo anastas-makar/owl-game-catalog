@@ -1,7 +1,7 @@
 {
   "templateId": "reader-armchair",
   "name": "Кресло «Чтец»",
-  "imageKey": "furniture/reader-armchair.png",
+  "imageKey": "furniture/reader-armchair.webp",
   "price": 30,
   "height": 0.250,
   "width": 0.250,

@@ -1,7 +1,7 @@
 {
   "templateId": "echo-apple",
   "name": "Звенящее яблоко",
-  "imageKey": "furniture/echo-apple.png",
+  "imageKey": "furniture/echo-apple.webp",
   "price": 5,
   "height": 0.125,
   "width": 0.125,

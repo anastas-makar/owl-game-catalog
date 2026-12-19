@@ -1,7 +1,7 @@
 {
   "templateId": "small-refrigerator",
   "name": "Маленький холодильник",
-  "imageKey": "furniture/small-refrigerator.png",
+  "imageKey": "furniture/small-refrigerator.webp",
   "price": 90,
   "height": 0.300,
   "width": 0.300,
