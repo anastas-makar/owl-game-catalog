@@ -1,0 +1,30 @@
+{
+  "templateId": "woodland-nook-cottage",
+  "name": "Лесной уголок",
+  "imageKey": "houses/woodland-nook-cottage.webp",
+  "cost": 900,
+  "type": "HOUSE",
+  "rooms": [
+    {
+      "templateId": "living-room",
+      "name": "Жилая комната",
+      "imageKey": "rooms/olive-dots-window-room.webp",
+      "roomNumber": 10
+    },
+    {
+      "templateId": "bath-room",
+      "name": "Ванная",
+      "imageKey": "rooms/large-tile-bath-room.webp",
+      "roomNumber": 20
+    }
+  ],
+  "gardens": [
+    {
+      "templateId": "kitchen-garden",
+      "name": "Огород",
+      "imageKey": "gardens/seedbeds-and-grass-kitchen-garden.png",
+      "gardenNumber": 10,
+      "gardenType": "KITCHEN_GARDEN"
+    }
+  ]
+}
