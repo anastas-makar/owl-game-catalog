@@ -1,0 +1,12 @@
+{
+  "templateId": "glade-lynx",
+  "name": "Грозная рысь на солнечной опушке",
+  "description": "Рысь поджидает путников на солнечной лесной опушке.",
+  "imageKey": "enemies/glade-lynx.webp",
+  "health": 400,
+  "damage": 400,
+  "tags": [
+    "glade",
+    "forest"
+  ]
+}

@@ -1,0 +1,11 @@
+{
+  "templateId": "lake-pike",
+  "name": "Гигантская щука озёрных глубин",
+  "description": "Щука из глубины бросается на всё, что движется у воды.",
+  "imageKey": "enemies/lake-pike.webp",
+  "health": 400,
+  "damage": 450,
+  "tags": [
+    "lake"
+  ]
+}

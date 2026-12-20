@@ -1,0 +1,12 @@
+{
+  "templateId": "field-wolf",
+  "name": "Серый волк среди золотой пшеницы",
+  "description": "Серый волк бесшумно пробирается сквозь золотую пшеницу.",
+  "imageKey": "enemies/field-wolf.webp",
+  "health": 400,
+  "damage": 400,
+  "tags": [
+    "field",
+    "plain"
+  ]
+}

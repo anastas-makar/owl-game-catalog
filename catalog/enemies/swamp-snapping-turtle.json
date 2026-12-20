@@ -1,0 +1,11 @@
+{
+  "templateId": "swamp-snapping-turtle",
+  "name": "Болотная черепаха-щелкун",
+  "description": "Тяжёлый панцирь скрывает проворную и опасную болотную черепаху.",
+  "imageKey": "enemies/swamp-snapping-turtle.webp",
+  "health": 400,
+  "damage": 350,
+  "tags": [
+    "swamp"
+  ]
+}

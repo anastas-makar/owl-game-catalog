@@ -1,0 +1,12 @@
+{
+  "templateId": "hill-badger",
+  "name": "Суровый гигантский барсук",
+  "description": "Огромный барсук защищает нору на травянистом холме.",
+  "imageKey": "enemies/hill-badger.webp",
+  "health": 450,
+  "damage": 350,
+  "tags": [
+    "hill",
+    "plain"
+  ]
+}

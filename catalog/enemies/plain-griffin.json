@@ -1,0 +1,12 @@
+{
+  "templateId": "plain-griffin",
+  "name": "Молодой грифон золотых равнин",
+  "description": "Молодой грифон патрулирует золотистые травы равнины.",
+  "imageKey": "enemies/plain-griffin.webp",
+  "health": 450,
+  "damage": 450,
+  "tags": [
+    "plain",
+    "bird"
+  ]
+}

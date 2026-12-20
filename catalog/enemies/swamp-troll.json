@@ -1,0 +1,11 @@
+{
+  "templateId": "swamp-troll",
+  "name": "Мшистый болотный тролль",
+  "description": "Молчаливый тролль, поросший мхом и грязью, охраняет топи.",
+  "imageKey": "enemies/swamp-troll.webp",
+  "health": 550,
+  "damage": 500,
+  "tags": [
+    "swamp"
+  ]
+}

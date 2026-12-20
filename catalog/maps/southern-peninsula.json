@@ -27,17 +27,13 @@
       "slotId": "enemy-1",
       "x": 0.38,
       "y": 0.46,
-      "requiredTags": [
-        "bird"
-      ]
+      "requiredTags": ["plain"]
     },
     {
       "slotId": "enemy-2",
       "x": 0.61,
       "y": 0.67,
-      "requiredTags": [
-        "bird"
-      ]
+      "requiredTags": ["field"]
     }
   ],
   "completionMedalTemplateId": "southern-peninsula-liberator",

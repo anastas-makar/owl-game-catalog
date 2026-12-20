@@ -1,0 +1,12 @@
+{
+  "templateId": "glade-stag",
+  "name": "Чаролесный олень",
+  "description": "Олень с ветвистыми рогами не пускает чужаков на поляну.",
+  "imageKey": "enemies/glade-stag.webp",
+  "health": 450,
+  "damage": 400,
+  "tags": [
+    "glade",
+    "forest"
+  ]
+}

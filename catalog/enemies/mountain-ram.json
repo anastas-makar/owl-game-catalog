@@ -1,0 +1,11 @@
+{
+  "templateId": "mountain-ram",
+  "name": "Каменный баран горных вершин",
+  "description": "Каменная броня и тяжёлые рога помогают барану на горных тропах.",
+  "imageKey": "enemies/mountain-ram.webp",
+  "health": 500,
+  "damage": 400,
+  "tags": [
+    "mountain"
+  ]
+}

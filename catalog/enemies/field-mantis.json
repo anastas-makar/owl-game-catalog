@@ -1,0 +1,12 @@
+{
+  "templateId": "field-mantis",
+  "name": "Янтарный богомол в золотом поле",
+  "description": "Гигантский богомол ждёт добычу среди колосьев.",
+  "imageKey": "enemies/field-mantis.webp",
+  "health": 350,
+  "damage": 400,
+  "tags": [
+    "field",
+    "plain"
+  ]
+}
