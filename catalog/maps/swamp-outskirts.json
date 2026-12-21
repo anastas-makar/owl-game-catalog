@@ -32,8 +32,8 @@
   "enemySlots": [
     {
       "slotId": "enemy-1",
-      "x": 0.38,
-      "y": 0.46,
+      "x": 0.544,
+      "y": 0.395,
       "requiredTags": [
         "swamp",
         "weak"
@@ -41,8 +41,8 @@
     },
     {
       "slotId": "enemy-2",
-      "x": 0.61,
-      "y": 0.67,
+      "x": 0.395,
+      "y": 0.368,
       "requiredTags": [
         "swamp"
       ]
