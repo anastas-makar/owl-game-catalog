@@ -1,0 +1,12 @@
+{
+  "templateId": "river-serpent",
+  "name": "Сине-зелёный речной змей",
+  "description": "Из речного потока поднимается чешуйчатый змей.",
+  "imageKey": "enemies/river-serpent.webp",
+  "health": 500,
+  "damage": 450,
+  "tags": [
+    "river",
+    "snake"
+  ]
+}

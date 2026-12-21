@@ -1,0 +1,12 @@
+{
+  "templateId": "plain-dust-wisp",
+  "name": "Пыльный элементаль равнины",
+  "description": "Ветер собирает пыль в беспокойного духа равнины.",
+  "imageKey": "enemies/plain-dust-wisp.webp",
+  "health": 300,
+  "damage": 350,
+  "tags": [
+    "plain",
+    "weak"
+  ]
+}

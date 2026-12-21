@@ -25,22 +25,18 @@
   "enemySlots": [
     {
       "slotId": "enemy-1",
-      "x": 0.38,
-      "y": 0.46,
-      "requiredTags": [
-        "bird"
-      ]
+      "x": 0.660,
+      "y": 0.583,
+      "requiredTags": ["plain"]
     },
     {
       "slotId": "enemy-2",
-      "x": 0.61,
-      "y": 0.67,
-      "requiredTags": [
-        "bird"
-      ]
+      "x": 0.309,
+      "y": 0.620,
+      "requiredTags": ["field"]
     }
   ],
-  "completionMedalTemplateId": "first-liberation",
+  "completionMedalTemplateId": "southern-peninsula-liberator",
   "completionLootBundle": {
     "gardenItemLoot": {
       "templateIds": [

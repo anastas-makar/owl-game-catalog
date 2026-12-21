@@ -25,22 +25,18 @@
   "enemySlots": [
     {
       "slotId": "enemy-1",
-      "x": 0.38,
-      "y": 0.46,
-      "requiredTags": [
-        "bird"
-      ]
+      "x": 0.730,
+      "y": 0.533,
+      "requiredTags": ["waterfall"]
     },
     {
       "slotId": "enemy-2",
-      "x": 0.61,
-      "y": 0.67,
-      "requiredTags": [
-        "snake"
-      ]
+      "x": 0.347,
+      "y": 0.414,
+      "requiredTags": ["river"]
     }
   ],
-  "completionMedalTemplateId": "first-liberation",
+  "completionMedalTemplateId": "waterfalls-liberator",
   "completionLootBundle": {
     "gardenItemLoot": {
       "templateIds": [

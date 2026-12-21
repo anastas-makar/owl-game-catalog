@@ -16,22 +16,18 @@
   "enemySlots": [
     {
       "slotId": "enemy-1",
-      "x": 0.38,
-      "y": 0.46,
-      "requiredTags": [
-        "snake"
-      ]
+      "x": 0.836,
+      "y": 0.407,
+      "requiredTags": ["forest"]
     },
     {
       "slotId": "enemy-2",
-      "x": 0.61,
-      "y": 0.67,
-      "requiredTags": [
-        "snake"
-      ]
+      "x": 0.588,
+      "y": 0.682,
+      "requiredTags": ["river"]
     }
   ],
-  "completionMedalTemplateId": "first-liberation",
+  "completionMedalTemplateId": "forest-river-liberator",
   "completionLootBundle": {
     "gardenItemLoot": {
       "templateIds": [

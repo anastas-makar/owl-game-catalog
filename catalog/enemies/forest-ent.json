@@ -1,0 +1,11 @@
+{
+  "templateId": "forest-ent",
+  "name": "Древний мшистый энт",
+  "description": "Старое дерево с суровым лицом охраняет лесную чащу.",
+  "imageKey": "enemies/forest-ent.webp",
+  "health": 550,
+  "damage": 400,
+  "tags": [
+    "forest"
+  ]
+}

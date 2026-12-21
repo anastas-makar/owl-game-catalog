@@ -1,0 +1,11 @@
+{
+  "templateId": "marsh-crocodile",
+  "name": "Враждебный болотный крокодил",
+  "description": "Затаившийся в камышах крокодил хватает всё, что подходит близко.",
+  "imageKey": "enemies/marsh-crocodile.webp",
+  "health": 450,
+  "damage": 450,
+  "tags": [
+    "swamp"
+  ]
+}

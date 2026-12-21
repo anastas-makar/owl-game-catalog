@@ -1,0 +1,12 @@
+{
+  "templateId": "ghostly-marsh-frog",
+  "name": "Призрачная лягушка болотной чащи",
+  "description": "Полупрозрачная лягушка появляется над болотной водой.",
+  "imageKey": "enemies/ghostly-marsh-frog.webp",
+  "health": 250,
+  "damage": 250,
+  "tags": [
+    "swamp",
+    "weak"
+  ]
+}

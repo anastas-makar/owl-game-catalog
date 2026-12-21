@@ -1,0 +1,11 @@
+{
+  "templateId": "river-otter",
+  "name": "Гигантская речная выдра",
+  "description": "Выдра охраняет каменистый участок бурной реки.",
+  "imageKey": "enemies/river-otter.webp",
+  "health": 350,
+  "damage": 350,
+  "tags": [
+    "river"
+  ]
+}

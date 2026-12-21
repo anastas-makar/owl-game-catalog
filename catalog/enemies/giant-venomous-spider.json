@@ -1,0 +1,12 @@
+{
+  "templateId": "giant-venomous-spider",
+  "name": "Ядовитый болотный паук",
+  "description": "Крупный паук плетёт липкую сеть между болотными корнями.",
+  "imageKey": "enemies/giant-venomous-spider.webp",
+  "health": 350,
+  "damage": 400,
+  "tags": [
+    "swamp",
+    "forest"
+  ]
+}

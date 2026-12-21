@@ -25,22 +25,18 @@
   "enemySlots": [
     {
       "slotId": "enemy-1",
-      "x": 0.38,
-      "y": 0.46,
-      "requiredTags": [
-        "bird"
-      ]
+      "x": 0.624,
+      "y": 0.635,
+      "requiredTags": ["lake"]
     },
     {
       "slotId": "enemy-2",
-      "x": 0.61,
-      "y": 0.67,
-      "requiredTags": [
-        "snake"
-      ]
+      "x": 0.708,
+      "y": 0.252,
+      "requiredTags": ["plain"]
     }
   ],
-  "completionMedalTemplateId": "first-liberation",
+  "completionMedalTemplateId": "island-lake-liberator",
   "completionLootBundle": {
     "gardenItemLoot": {
       "templateIds": [

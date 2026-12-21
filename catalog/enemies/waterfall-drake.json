@@ -1,0 +1,12 @@
+{
+  "templateId": "waterfall-drake",
+  "name": "Синяя виверна у водопада",
+  "description": "Синяя виверна прячется в брызгах у подножия водопада.",
+  "imageKey": "enemies/waterfall-drake.webp",
+  "health": 500,
+  "damage": 500,
+  "tags": [
+    "waterfall",
+    "river"
+  ]
+}

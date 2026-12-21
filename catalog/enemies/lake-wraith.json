@@ -1,0 +1,12 @@
+{
+  "templateId": "lake-wraith",
+  "name": "Водяной призрак над тихим озером",
+  "description": "Над тихим озером мерцает холодный водяной призрак.",
+  "imageKey": "enemies/lake-wraith.webp",
+  "health": 400,
+  "damage": 400,
+  "tags": [
+    "lake",
+    "undead"
+  ]
+}

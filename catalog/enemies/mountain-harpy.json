@@ -1,0 +1,12 @@
+{
+  "templateId": "mountain-harpy",
+  "name": "Свирепая горная гарпия",
+  "description": "Гарпия кружит над скалами и защищает своё гнездо.",
+  "imageKey": "enemies/mountain-harpy.webp",
+  "health": 400,
+  "damage": 450,
+  "tags": [
+    "mountain",
+    "bird"
+  ]
+}

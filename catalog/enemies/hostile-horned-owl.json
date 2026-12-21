@@ -1,0 +1,13 @@
+{
+  "templateId": "hostile-horned-owl",
+  "name": "Враждебная рогатая сова",
+  "description": "Рогатая сова бесшумно сторожит болотные деревья.",
+  "imageKey": "enemies/hostile-horned-owl.webp",
+  "health": 350,
+  "damage": 350,
+  "tags": [
+    "swamp",
+    "forest",
+    "bird"
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "templateId": "hostile-wild-boar",
+  "name": "Яростный болотный вепрь",
+  "description": "Крупный вепрь роется в сырой земле и не терпит чужаков.",
+  "imageKey": "enemies/hostile-wild-boar.webp",
+  "health": 450,
+  "damage": 400,
+  "tags": [
+    "swamp",
+    "forest",
+    "hill"
+  ]
+}

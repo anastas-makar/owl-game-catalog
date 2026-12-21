@@ -1,0 +1,12 @@
+{
+  "templateId": "forest-moth",
+  "name": "Гигантская лесная моль с яркими глазами",
+  "description": "Крылья лесной моли покрыты узорами, похожими на глаза.",
+  "imageKey": "enemies/forest-moth.webp",
+  "health": 300,
+  "damage": 350,
+  "tags": [
+    "forest",
+    "flying"
+  ]
+}

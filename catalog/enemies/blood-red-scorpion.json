@@ -1,0 +1,11 @@
+{
+  "templateId": "blood-red-scorpion",
+  "name": "Кроваво-красный скорпион болот",
+  "description": "Красный скорпион прячется на сухих кочках среди трясины.",
+  "imageKey": "enemies/blood-red-scorpion.webp",
+  "health": 350,
+  "damage": 450,
+  "tags": [
+    "swamp"
+  ]
+}
