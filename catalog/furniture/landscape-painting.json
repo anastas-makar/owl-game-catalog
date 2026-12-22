@@ -1,0 +1,9 @@
+{
+  "templateId": "landscape-painting",
+  "name": "Пейзаж",
+  "imageKey": "furniture/landscape-painting.webp",
+  "price": 10,
+  "height": 0.159,
+  "width": 0.150,
+  "type": "OTHER"
+}

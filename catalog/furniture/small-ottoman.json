@@ -1,0 +1,9 @@
+{
+  "templateId": "small-ottoman",
+  "name": "Маленький пуфик",
+  "imageKey": "furniture/small-ottoman.webp",
+  "price": 10,
+  "height": 0.159,
+  "width": 0.150,
+  "type": "OTHER"
+}
