@@ -1,0 +1,9 @@
+{
+  "templateId": "light‑colored-bathtub",
+  "name": "Светлая ванна",
+  "imageKey": "furniture/light‑colored-bathtub.webp",
+  "price": 50,
+  "height": 0.300,
+  "width": 0.300,
+  "type": "OTHER"
+}

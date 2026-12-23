@@ -1,0 +1,9 @@
+{
+  "templateId": "palm-tree",
+  "name": "Пальма в горшке",
+  "imageKey": "furniture/palm-tree.webp",
+  "price": 25,
+  "height": 0.220,
+  "width": 0.187,
+  "type": "OTHER"
+}

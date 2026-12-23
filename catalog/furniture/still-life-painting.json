@@ -1,0 +1,9 @@
+{
+  "templateId": "still-life-painting",
+  "name": "Натюрморт",
+  "imageKey": "furniture/still-life-painting.webp",
+  "price": 60,
+  "height": 0.179,
+  "width": 0.180,
+  "type": "OTHER"
+}

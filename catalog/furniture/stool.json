@@ -1,0 +1,9 @@
+{
+  "templateId": "stool",
+  "name": "Табуретка",
+  "imageKey": "furniture/stool.webp",
+  "price": 20,
+  "height": 0.157,
+  "width": 0.180,
+  "type": "OTHER"
+}
