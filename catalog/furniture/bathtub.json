@@ -2,8 +2,8 @@
   "templateId": "bathtub",
   "name": "Ванна",
   "imageKey": "furniture/bathtub.webp",
-  "price": 20,
-  "height": 0.159,
-  "width": 0.150,
+  "price": 50,
+  "height": 0.300,
+  "width": 0.300,
   "type": "OTHER"
 }

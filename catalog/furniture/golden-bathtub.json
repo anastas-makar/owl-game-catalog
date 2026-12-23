@@ -2,8 +2,8 @@
   "templateId": "golden-bathtub",
   "name": "Золотая ванна",
   "imageKey": "furniture/golden-bathtub.webp",
-  "price": 10,
-  "height": 0.159,
-  "width": 0.150,
+  "price": 70,
+  "height": 0.165,
+  "width": 0.300,
   "type": "OTHER"
 }

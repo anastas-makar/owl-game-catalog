@@ -3,7 +3,7 @@
   "name": "Цветок в горшке",
   "imageKey": "furniture/flower.webp",
   "price": 5,
-  "height": 0.159,
-  "width": 0.150,
+  "height": 0.180,
+  "width": 0.120,
   "type": "OTHER"
 }

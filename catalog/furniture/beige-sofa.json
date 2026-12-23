@@ -2,8 +2,8 @@
   "templateId": "beige-sofa",
   "name": "Бежевый диван",
   "imageKey": "furniture/beige-sofa.webp",
-  "price": 15,
-  "height": 0.159,
-  "width": 0.150,
+  "price": 35,
+  "height": 0.300,
+  "width": 0.300,
   "type": "OTHER"
 }
